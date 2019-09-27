@@ -4,4 +4,4 @@ Enable the subscriber button in the admin panel
 
 Start the subscriber page
 
-nohup ./<path>/server.py &
+`nohup ./<path>/server.py &`
